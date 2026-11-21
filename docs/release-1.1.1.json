@@ -1,0 +1,106 @@
+{
+  "package": "wanmian.hook.mihayou",
+  "version_name": "1.1.1",
+  "version_code": 3,
+  "label": "扫码登录与键鼠",
+  "scope": [
+    "com.miHoYo.Yuanshen"
+  ],
+  "apk": "app\\build\\outputs\\apk\\release\\app-release.apk",
+  "bytes": 347675,
+  "sha256": "2840c4b1aa952b5c0d2b4a6cd982096b8b5644924123fe0e0778766039b0c8b3",
+  "certificate_sha256": "3169dca530c62e7b2631fb805e38062ca1b341de4ee250eee84c1874a2ed33bd",
+  "signature_schemes": {
+    "v1": "false",
+    "v2": "true",
+    "v3": "false",
+    "v3.1": "false",
+    "v4": "false"
+  },
+  "permission_count": 0,
+  "native_library_count": 1,
+  "native_sha256": "50fb5b2516b2b57ff91832a4e7e2f1b78f9ff712d9f0e2c05abd650c9cd46b6d",
+  "input_assertions": 626,
+  "game_abi": {
+    "build_id": "6d85e3141bcd6b508f3e853bab508cc407278eac",
+    "instruction_guards_verified": 49,
+    "relative_mouse_guards_verified": 15,
+    "executable_bounds": [
+      "0x43b0140",
+      "0x13e63d10"
+    ],
+    "cursor_vtable_slots_verified": 4
+  },
+  "defined_dex_class_count": 41,
+  "protocol_assertions": 126,
+  "sdk_contracts": {
+    "public_method_contracts": 34,
+    "private_method_contracts": 1,
+    "public_field_contracts": 7
+  },
+  "source_sha256": {
+    "Entry.java": "70cf71b3106180fd6ca66b87008f36411466e7ddaddf71942b01c63bf11e029c",
+    "GameInput.java": "51a07ef82acfa52a13788a4238ae813633766950661d23f65f2aaddad6162090",
+    "GamePointerCapture.java": "32bc6ee28b0020116d29607a5ffa3ca66f06ab92269b7340e879117b9003180d",
+    "GameQrLogin.java": "4e24ce6c0e93ef996f61530a3d821936dc48fbaeb678c1c4810ed68be74cbef1",
+    "InputNative.java": "3bd85787f86733bfd9365d3fd16c4a5b545720b69ca8c6b5c67d5099ef0eb729",
+    "KeyboardMousePointer.java": "2b064d9c75a764b13d62df72acf2c17ce165a9047fa23b6e94981874841ec9fd",
+    "MainActivity.java": "38fb752a334f610d4ef232eee8c0141b3911550bedd60ee965b1f2571d15bec4",
+    "QrLog.java": "30bb43ac16d5d0a6d9b6e2405ad66d928fc350b87448ed0d48d83fe9c650ae44",
+    "QrLoginDialog.java": "78f1cb4c75b652c592ec769dadf7b81bedb6db913fd09dbf0fe7224968d8f219",
+    "QrLoginGate.java": "91779954ffc9a9d92bd9fb9b2302f8a668bfeb8faf0b56f5c9013236721d23c9",
+    "QrLoginProtocol.java": "566cc5e1379fc7ac716d20ffd54cf31c2e0ae23b4aa8b9f45ed335fc119f29e4",
+    "QrLoginSdk.java": "6338651b212d24a0fd84b187e91de88510223b4767e75549b151e0e9940404f1"
+  },
+  "baseline_user_confirmed_success": true,
+  "standalone_device_login_verified": false,
+  "combined_standalone_device_input_verified": false,
+  "local_only": true,
+  "delivered_apk": "wanmian.hook.mihayou-1.1.1.apk",
+  "uploaded": false,
+  "installed_on_device": false,
+  "release_date": "2026-11-15",
+  "features": [
+    "qr_login",
+    "keyboard_mouse_toggle",
+    "desktop_layout",
+    "relative_pointer_capture",
+    "mouse_sensitivity",
+    "desktop_style_qr_page"
+  ],
+  "input_switch_default": "off; in-game button or F8; not persisted",
+  "extra_native_guards_verified": 2,
+  "test_results": {
+    "test_keyboard_mouse.py": 557,
+    "test_keyboard_pointer.py": 40,
+    "test_mouse_relative.py": 29
+  },
+  "input_regression_report_reused_with_matching_source_hashes": true,
+  "native_identical_to_1_1_0": true,
+  "unchanged_java_sources_from_1_1_0": [
+    "Entry.java",
+    "GameInput.java",
+    "GamePointerCapture.java",
+    "InputNative.java",
+    "KeyboardMousePointer.java",
+    "MainActivity.java",
+    "QrLog.java",
+    "QrLoginGate.java",
+    "QrLoginProtocol.java",
+    "QrLoginSdk.java"
+  ],
+  "changed_existing_java_sources": [
+    "GameQrLogin.java"
+  ],
+  "new_java_sources": [
+    "QrLoginDialog.java"
+  ],
+  "qr_ui_device_verified": false,
+  "qr_ui_notes": [
+    "Dimmed game background; centered rounded white card; original SDK logo.",
+    "Click QR to refresh; account-login and close controls return to original SDK UI.",
+    "Loading, waiting for scan, waiting for confirmation, verifying and expired/error states.",
+    "Window-size layout with system bar and cutout insets; narrow headers place logo below controls.",
+    "Login persistence remains managed by the existing SDK; no extra remember-login setting."
+  ]
+}

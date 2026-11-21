@@ -1,0 +1,90 @@
+plugins { id 'com.android.application' }
+
+// The release key and passwords remain outside this project.
+def signingPath = project.findProperty('signingProperties') ?: System.getenv('MIHAYOU_SIGNING_PROPERTIES')
+def releaseProperties = new Properties()
+if (signingPath) {
+    def propertiesFile = file(signingPath)
+    if (!propertiesFile.isFile()) throw new GradleException('Signing properties file not found')
+    propertiesFile.withInputStream { releaseProperties.load(it) }
+    ['storePassword': 'MIHAYOU_KEYSTORE_PASSWORD', 'keyPassword': 'MIHAYOU_KEY_PASSWORD'].each { field, variable ->
+        if (!releaseProperties.getProperty(field)) {
+            releaseProperties.setProperty(field, System.getenv(variable) ?: '')
+        }
+    }
+    ['storeFile', 'storePassword', 'keyAlias', 'keyPassword'].each { field ->
+        if (!releaseProperties.getProperty(field)) throw new GradleException('Missing signing field: ' + field)
+    }
+    def keyFile = new File(releaseProperties.getProperty('storeFile'))
+    if (!keyFile.isAbsolute()) keyFile = new File(propertiesFile.parentFile, keyFile.path)
+    if (!keyFile.isFile()) throw new GradleException('Release key file not found')
+    releaseProperties.setProperty('storeFile', keyFile.canonicalPath)
+}
+
+android {
+    namespace 'Columbina.Hyposelenia'
+    compileSdkVersion 'android-37.0'
+    defaultConfig {
+        applicationId 'Columbina.Hyposelenia'
+        minSdk 26
+        targetSdk 37
+        versionCode 19
+        versionName '1.7.0'
+        ndk { abiFilters 'arm64-v8a' }
+        def inputLibrary = file('src/main/jniLibs/arm64-v8a/libmihayou_input.so')
+        if (!inputLibrary.isFile()) throw new GradleException('Run tools/build_native.py before building the APK')
+        def digest = java.security.MessageDigest.getInstance('SHA-256')
+        inputLibrary.withInputStream { stream ->
+            byte[] buffer = new byte[65536]
+            int count
+            while ((count = stream.read(buffer)) != -1) digest.update(buffer, 0, count)
+        }
+        buildConfigField 'String', 'INPUT_SHA256', '"' + digest.digest().encodeHex().toString() + '"'
+    }
+    buildFeatures { buildConfig true }
+    testOptions {
+        unitTests.includeAndroidResources = true
+        unitTests.all {
+            maxHeapSize = '2g'
+            systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2'
+        }
+    }
+    packaging {
+        jniLibs {
+            useLegacyPackaging = false
+            // Already stripped by build_native.py; retain the SHA-256 checked by the loader.
+            keepDebugSymbols += ['**/libmihayou_input.so']
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    signingConfigs {
+        if (signingPath) {
+            releaseKey {
+                storeFile file(releaseProperties.getProperty('storeFile'))
+                storePassword releaseProperties.getProperty('storePassword')
+                keyAlias releaseProperties.getProperty('keyAlias')
+                keyPassword releaseProperties.getProperty('keyPassword')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            debuggable false
+            minifyEnabled true
+            shrinkResources true
+            if (signingPath) signingConfig signingConfigs.releaseKey
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+dependencies {
+    compileOnly files('libs/xposed-api-82.jar')
+    implementation 'com.google.zxing:core:3.5.3'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.16.1'
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

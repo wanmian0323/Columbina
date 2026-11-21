@@ -1,0 +1,10 @@
+{
+  "build_id": "6d85e3141bcd6b508f3e853bab508cc407278eac",
+  "cursor_vtable_rva": "0x154c8498",
+  "cursor_slots": [
+    {"offset": "0x58", "function_rva": "0x4437e64"},
+    {"offset": "0x60", "function_rva": "0x442535c"},
+    {"offset": "0x70", "function_rva": "0x4403b40"},
+    {"offset": "0x78", "function_rva": "0x442535c"}
+  ]
+}

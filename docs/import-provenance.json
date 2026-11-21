@@ -1,0 +1,51 @@
+{
+  "baseline": "ModGlass QR test4 (245)",
+  "baseline_confirmed_by_user": true,
+  "baseline_apk_sha256": "3c943e9a8881a21604979f5317e3163d660951a3c222cdaf7f692514629011d7",
+  "files": {
+    "GameQrLogin.java": {
+      "baseline_sha256": "ad50c30a28eaecd50e7ae1daba551b438ad07b322a67283dcda6456f22f9e4bd",
+      "baseline_revision": 245,
+      "standalone_sha256": "4e24ce6c0e93ef996f61530a3d821936dc48fbaeb678c1c4810ed68be74cbef1",
+      "changes": "package, standalone activation, diagnostic location; 1.1.1 replaces only login presentation with QrLoginDialog",
+      "qr_only_1_0_0_sha256": "6ad499bedaa29a53780d5b8032a6a9ea04388b9d316be952312d89382707cac9",
+      "qr_input_1_1_0_sha256": "3e65d1ec9d65d4acba74cdfdf7973cb9685b81b1bee78b3dfdcfcede8a66a283"
+    },
+    "QrLoginProtocol.java": {
+      "baseline_sha256": "1a1eb39e8e95e4ab1f3bf92e741b0544184c9858cc073b0a00c12d6ba7f87ed9",
+      "baseline_revision": 245,
+      "standalone_sha256": "566cc5e1379fc7ac716d20ffd54cf31c2e0ae23b4aa8b9f45ed335fc119f29e4",
+      "changes": "package declaration only",
+      "qr_only_1_0_0_sha256": "fbea996157cb8cca12b4001151fc4aa28f64374cffd00929157d3f5085a29bbb"
+    },
+    "QrLoginGate.java": {
+      "baseline_sha256": "2aa84ffabdea1a6664f179338e206c477482d2f07e9ddd1ef81c88e65b3c9b5e",
+      "baseline_revision": 245,
+      "standalone_sha256": "91779954ffc9a9d92bd9fb9b2302f8a668bfeb8faf0b56f5c9013236721d23c9",
+      "changes": "package declaration only",
+      "qr_only_1_0_0_sha256": "c8c339cde49a5002f9fc91230279b091258b3e642fa0a542449bbefde2717393"
+    },
+    "QrLoginSdk.java": {
+      "baseline_sha256": "f7bcbf2ca366721b87fd69d754e9aad42fd8d511d6a1bd2c6db7d9486a7ae4cd",
+      "baseline_revision": 245,
+      "standalone_sha256": "6338651b212d24a0fd84b187e91de88510223b4767e75549b151e0e9940404f1",
+      "changes": "package declaration only",
+      "qr_only_1_0_0_sha256": "25de5a260ee904221d93e83c598b573e2dcfacaed534d62715636788c34135fe"
+    }
+  },
+  "current_package": "wanmian.hook.mihayou",
+  "current_version": "1.5.1",
+  "current_label": "手游优化助手",
+  "qr_only_snapshot": ".build/history/qr-only-1.0.0.zip",
+  "qr_input_1_1_0_snapshot": ".build/history/qr-input-1.1.0.zip",
+  "presentation": {
+    "file": "QrLoginDialog.java",
+    "sha256": "78f1cb4c75b652c592ec769dadf7b81bedb6db913fd09dbf0fe7224968d8f219",
+    "description": "Desktop-style centered QR card with original game SDK logo, state feedback, refresh, account-login return and close controls",
+    "logo_runtime_source": "game assets/sdk/img/img_logo_default.png",
+    "logo_static_sample_sha256": "52b6b5e2efe5b6ed8857a088c0293a6256efb20a859016f26cb0e3449e4588c2",
+    "extra_credential_storage": false,
+    "device_rendering_verified": false
+  },
+  "qr_input_1_1_1_snapshot": ".build/history/qr-input-1.1.1.zip"
+}

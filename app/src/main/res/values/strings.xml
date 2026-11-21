@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Columbina</string>
+    <string name="module_description">账号签到与官方资讯 · 原神国服官服扫码登录 · 局内键鼠与画面优化</string>
+    <string name="intro">功能设置已迁入游戏内的 ImGui 菜单。进入游戏后点左侧「助手」，或按 F9 / Insert 呼出。</string>
+    <string name="instructions">1. 在 LSPosed 中启用「Columbina」，作用域勾选原神官服，完全退出并重新打开游戏。\n\n2. 局内菜单分为「输入」「画面」「其他」「状态」。所有功能在菜单内选择，支持触屏和鼠标，修改自动保存；右上角关闭或按 F9 收起。菜单打开时会释放游戏的鼠标捕获。\n\n3. 输入页：键鼠开关、0–100 鼠标灵敏度。M 地图左键拖动，Esc 派蒙，Tab 转盘，Alt 释放鼠标，F8 临时切换本次游戏键鼠。\n\n4. 画面页：固定广角 FOV 30–120、目标帧率 FPS 30–165、禁雾和禁用剧情／事件镜头移动。其他页：派蒙跟随、隐藏右下角 UID、隐藏资料页 UID。首次使用全部默认关闭。\n\n5. 局内设置保存在游戏的私有目录，下次进入自动读取；清除游戏数据会清除这些设置。关闭画面或 UID 功能后，按对象和当前状态检查恢复模块接管的设置。\n\n6. 扫码入口仍在游戏账号登录页左下角。由账号所有者扫描，并在自己的设备确认。</string>
+    <string name="scope_note">当前原生优化适配原神国服官服 7.2.0 的指定 Build ID。版本或指令不匹配时会停止，不会强行写入。扫码与游戏登录需要联网。</string>
+    <string name="coexistence_note">允许与 ModGlass、旧 wanmian.kook.mihayou 等模块共存，不要求取消其他模块的原神作用域。已识别的常规 Hook 保留原调用链；未知指令改写仍会提示。同类键鼠、广角或画面选项同时开启可能互相覆盖，需要时只关闭其中一边的重复功能。</string>
+    <string-array name="xposed_scope">
+        <item>com.miHoYo.Yuanshen</item>
+    </string-array>
+</resources>

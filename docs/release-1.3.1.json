@@ -1,0 +1,141 @@
+{
+  "package": "wanmian.hook.mihayou",
+  "version_name": "1.3.1",
+  "version_code": 6,
+  "label": "手游优化助手",
+  "label_fixed": true,
+  "scope": [
+    "com.miHoYo.Yuanshen"
+  ],
+  "apk": "app\\build\\outputs\\apk\\release\\app-release.apk",
+  "bytes": 363471,
+  "sha256": "a2ce8591efb7e9a8553f8be429c9eb521c364e408458770e8959097af5f7a729",
+  "certificate_sha256": "3169dca530c62e7b2631fb805e38062ca1b341de4ee250eee84c1874a2ed33bd",
+  "signature_schemes": {
+    "v1": "false",
+    "v2": "true",
+    "v3": "false",
+    "v3.1": "false",
+    "v4": "false"
+  },
+  "permission_count": 0,
+  "native_library_count": 1,
+  "native_sha256": "b7222d0d469d1cd1f6921e84f52ce0a6ba302a36a6177634b0fd27f1309e7f7d",
+  "input_assertions": 785,
+  "game_abi": {
+    "build_id": "6d85e3141bcd6b508f3e853bab508cc407278eac",
+    "instruction_guards_verified": 49,
+    "relative_mouse_guards_verified": 15,
+    "keyboard_bridge_guards_verified": 13,
+    "escape_probe_guards_verified": 7,
+    "graphics_guards_verified": 12,
+    "map_pointer_guards_verified": 4,
+    "executable_bounds": [
+      "0x43b0140",
+      "0x13e63d10"
+    ],
+    "cursor_vtable_slots_verified": 4
+  },
+  "defined_dex_class_count": 46,
+  "protocol_assertions": 126,
+  "sdk_contracts": {
+    "public_method_contracts": 34,
+    "private_method_contracts": 1,
+    "public_field_contracts": 7,
+    "unity_input_method_contracts": 3
+  },
+  "source_sha256": {
+    "Entry.java": "b83e5507b12edad0c8c9dc8a9c9d4d996c057a3359289c94ef331ffbf11bf4cf",
+    "GameInput.java": "f5a4809415a5af19a3b185ed1df8e1b5e102c7ddc28151d75d4ac8cabf01057b",
+    "GameKeys.java": "ddf7845ded0ba123513038f2ec9071c7f590b4e9624a3512f88f1df62d375da4",
+    "GamePointerCapture.java": "32bc6ee28b0020116d29607a5ffa3ca66f06ab92269b7340e879117b9003180d",
+    "GameQrLogin.java": "4e24ce6c0e93ef996f61530a3d821936dc48fbaeb678c1c4810ed68be74cbef1",
+    "GameSettings.java": "18bdc68624fd1f759f87c732a2196e5606fa9dbc2f367fa7f756b8cd23e0bf32",
+    "InputNative.java": "8182b1ad40a75067f474e004875b4ece51dc5345d96a3b6c3c47a7efdc618ddf",
+    "InputSettings.java": "70420743e22b7a79414d7de88ff2f53652baddfd27cdfe5f681ec52b753f1148",
+    "KeyboardMousePointer.java": "ddc6cc8258179b9e8397b102269116156bb1603828eebaf857f9d13c1e66a0f3",
+    "MainActivity.java": "f5e325969f2eb3d5b0b59e2f4aef7d5b856a0a0e46c7aa616a5260a913e217f9",
+    "QrLog.java": "30bb43ac16d5d0a6d9b6e2405ad66d928fc350b87448ed0d48d83fe9c650ae44",
+    "QrLoginDialog.java": "78f1cb4c75b652c592ec769dadf7b81bedb6db913fd09dbf0fe7224968d8f219",
+    "QrLoginGate.java": "91779954ffc9a9d92bd9fb9b2302f8a668bfeb8faf0b56f5c9013236721d23c9",
+    "QrLoginProtocol.java": "566cc5e1379fc7ac716d20ffd54cf31c2e0ae23b4aa8b9f45ed335fc119f29e4",
+    "QrLoginSdk.java": "6338651b212d24a0fd84b187e91de88510223b4767e75549b151e0e9940404f1",
+    "WheelPointer.java": "500df255ff21909b8ae30473443b12cf4e62784aa1b1d44e9bb38b5f3a3eaea2"
+  },
+  "baseline_user_confirmed_success": true,
+  "version_1_3_0_device_feedback_received": true,
+  "version_1_3_0_reported_issues": [
+    "fixed FOV had no visible effect",
+    "M map could not be dragged",
+    "Escape did not open the Paimon menu"
+  ],
+  "standalone_device_login_verified": false,
+  "combined_standalone_device_input_verified": false,
+  "escape_device_behavior_verified": false,
+  "map_drag_device_behavior_verified": false,
+  "fov_device_behavior_verified": false,
+  "fps_device_behavior_verified": false,
+  "graphics_restore_device_verified": false,
+  "local_only": true,
+  "delivered_apk": "wanmian.hook.mihayou-1.3.1.apk",
+  "uploaded": false,
+  "installed_on_device": false,
+  "release_date": "2026-11-15",
+  "features": [
+    "qr_login",
+    "desktop_style_qr_page",
+    "module_input_settings",
+    "persistent_input_checkbox",
+    "automatic_input_activation",
+    "desktop_layout",
+    "relative_pointer_capture",
+    "mouse_sensitivity_0_100",
+    "native_escape_probe",
+    "delayed_escape_rewired_fallback",
+    "physical_back_escape_compatibility",
+    "return_tab_bridge",
+    "tab_wheel_position",
+    "m_map_virtual_drag",
+    "map_close_hook_cleanup",
+    "camera_fov_setter_interception",
+    "fps_unlock",
+    "ownership_aware_restore"
+  ],
+  "input_switch_default": "off on first install; persistent module checkbox; F8 overrides only the current keyboard/mouse session",
+  "sensitivity_range": {
+    "minimum": 0,
+    "maximum": 100,
+    "step": 0.1,
+    "default": 1
+  },
+  "graphics_switch_default": "FOV and FPS are independently off on first install",
+  "in_game_optimization_overlay": false,
+  "test_results": {
+    "test_keyboard_mouse.py": 564,
+    "test_keyboard_pointer.py": 45,
+    "test_mouse_relative.py": 31,
+    "test_input_keys.py": 99,
+    "test_graphics_settings.py": 46
+  },
+  "unchanged_qr_sources_from_1_1_1": [
+    "GameQrLogin.java",
+    "QrLoginDialog.java",
+    "QrLoginProtocol.java",
+    "QrLoginGate.java",
+    "QrLoginSdk.java",
+    "QrLog.java"
+  ],
+  "qr_reports_regenerated_with_matching_source_hashes": true,
+  "verification_status": {
+    "source_complete": true,
+    "host_tests_complete": true,
+    "game_elf_abi_complete": true,
+    "signed_build_complete": true,
+    "apk_verification_complete": true,
+    "escape_in_game_retest_complete": false,
+    "map_drag_in_game_retest_complete": false,
+    "fov_in_game_retest_complete": false,
+    "fps_in_game_test_complete": false
+  },
+  "implementation_notes": "docs/input-1.3.1.md"
+}

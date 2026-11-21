@@ -1,0 +1,7 @@
+Repository: https://github.com/jmpews/Dobby
+Commit: 21f07a5ce184cda9346afb8009c07fe7e47390d0
+Static archive: lib/arm64-v8a/libdobby.a
+Rebuilt for Columbina 1.7.0 using NDK 27.0.12077973; Android API 23; arm64-v8a.
+Release; DOBBY_DEBUG=OFF; Plugin.SymbolResolver=OFF; default NearBranch=ON.
+Unmodified pinned upstream source; file/debug prefix maps remove private build paths.
+Archive debug information stripped; see tools/build_dobby.ps1 for the rebuild procedure.

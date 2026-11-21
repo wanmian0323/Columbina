@@ -1,0 +1,53 @@
+{
+  "package": "wanmian.hook.mihayou",
+  "version_name": "1.4.0",
+  "version_code": 10,
+  "label": "手游优化助手",
+  "label_fixed": true,
+  "scope": [
+    "com.miHoYo.Yuanshen"
+  ],
+  "delivered_apk": "wanmian.hook.mihayou-1.4.0-imgui.apk",
+  "source_zip": "手游优化助手-1.4.0-ImGui-完整源码.zip",
+  "bytes": 920191,
+  "sha256": "ffa5c76f9591cb239c87e8e3f28990f80e82b7e5fc1982cc58bed6dd44cf7e07",
+  "native_sha256": "4237d900791a3c950e313956330c359ce008a1f16e3a921e816ad70742384765",
+  "certificate_sha256": "3169dca530c62e7b2631fb805e38062ca1b341de4ee250eee84c1874a2ed33bd",
+  "permission_count": 0,
+  "native_library_count": 1,
+  "native_abi": "arm64-v8a",
+  "native_page_size": 16384,
+  "input_assertions": 11246,
+  "protocol_assertions": 126,
+  "imgui_interaction_assertions": 33,
+  "game_abi": {
+    "build_id": "6d85e3141bcd6b508f3e853bab508cc407278eac",
+    "instruction_guards_verified": 49,
+    "relative_mouse_guards_verified": 15,
+    "keyboard_bridge_guards_verified": 13,
+    "open_paimon_guards_verified": 4,
+    "graphics_guards_verified": 17,
+    "map_pointer_guards_verified": 16,
+    "visual_feature_guards_verified": 29,
+    "event_camera_build_id_guarded_rva": "0xa090d1c",
+    "executable_bounds": [
+      "0x43b0140",
+      "0x13e63d10"
+    ],
+    "cursor_vtable_slots_verified": 4
+  },
+  "features": [
+    "in_game_imgui_menu",
+    "touch_and_mouse_controls",
+    "f9_insert_toggle",
+    "game_private_settings",
+    "input_graphics_visual_options"
+  ],
+  "previous_external_options_imported": false,
+  "release_date": "2026-11-21",
+  "uploaded": false,
+  "installed_on_device": false,
+  "in_game_menu_device_verified": false,
+  "local_only": true,
+  "implementation_notes": "docs/input-1.4.0.md"
+}

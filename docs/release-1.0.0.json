@@ -1,0 +1,19 @@
+{
+  "package": "wanmian.kook.mihayou",
+  "version_name": "1.0.0",
+  "version_code": 1,
+  "bytes": 26696,
+  "sha256": "237b08eb6439276a7b671959e6993366e1301e501f48e543263dee2d8b60af62",
+  "certificate_sha256": "3169dca530c62e7b2631fb805e38062ca1b341de4ee250eee84c1874a2ed33bd",
+  "scope": [
+    "com.miHoYo.Yuanshen"
+  ],
+  "protocol_assertions": 126,
+  "permission_count": 0,
+  "native_library_count": 0,
+  "apk": "wanmian.kook.mihayou-1.0.0.apk",
+  "source_project": "Columbina (historical workspace)",
+  "local_only": true,
+  "installed": false,
+  "standalone_device_login_verified": false
+}

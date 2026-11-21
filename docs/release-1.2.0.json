@@ -1,0 +1,105 @@
+{
+  "package": "wanmian.hook.mihayou",
+  "version_name": "1.2.0",
+  "version_code": 4,
+  "label": "扫码登录与键鼠",
+  "scope": [
+    "com.miHoYo.Yuanshen"
+  ],
+  "apk": "app\\build\\outputs\\apk\\release\\app-release.apk",
+  "bytes": 352551,
+  "sha256": "1a1b93ce6d755ceeef66a6f62917b3f3a2c2153a9baef82ac7bec0013dc465bd",
+  "certificate_sha256": "3169dca530c62e7b2631fb805e38062ca1b341de4ee250eee84c1874a2ed33bd",
+  "signature_schemes": {
+    "v1": "false",
+    "v2": "true",
+    "v3": "false",
+    "v3.1": "false",
+    "v4": "false"
+  },
+  "permission_count": 0,
+  "native_library_count": 1,
+  "native_sha256": "0ae86f3eb6249bbc2571ceb6c18adae37505a73706f09062efe3009b882d866c",
+  "input_assertions": 702,
+  "game_abi": {
+    "build_id": "6d85e3141bcd6b508f3e853bab508cc407278eac",
+    "instruction_guards_verified": 49,
+    "relative_mouse_guards_verified": 15,
+    "keyboard_bridge_guards_verified": 13,
+    "executable_bounds": [
+      "0x43b0140",
+      "0x13e63d10"
+    ],
+    "cursor_vtable_slots_verified": 4
+  },
+  "defined_dex_class_count": 46,
+  "protocol_assertions": 126,
+  "sdk_contracts": {
+    "public_method_contracts": 34,
+    "private_method_contracts": 1,
+    "public_field_contracts": 7,
+    "unity_input_method_contracts": 3
+  },
+  "source_sha256": {
+    "Entry.java": "70cf71b3106180fd6ca66b87008f36411466e7ddaddf71942b01c63bf11e029c",
+    "GameInput.java": "9364aaab62386bf923cb3bf18186135eb511b771393780c61b975f7abb1cc824",
+    "GameKeys.java": "f7b83b11ef9216daaf614117ceb32000f61f60d0c2ecec6105491aec5bdeaf20",
+    "GamePointerCapture.java": "32bc6ee28b0020116d29607a5ffa3ca66f06ab92269b7340e879117b9003180d",
+    "GameQrLogin.java": "4e24ce6c0e93ef996f61530a3d821936dc48fbaeb678c1c4810ed68be74cbef1",
+    "GameSettings.java": "18bdc68624fd1f759f87c732a2196e5606fa9dbc2f367fa7f756b8cd23e0bf32",
+    "InputNative.java": "30162a27c3e21453a3ef46a464d5d29e6650e8ea0502b3950795f2c1e0bca0ca",
+    "InputSettings.java": "383083489fe40d83642a66029589b41a03a4585f7f455e0a997c5040d332a9e6",
+    "KeyboardMousePointer.java": "ddc6cc8258179b9e8397b102269116156bb1603828eebaf857f9d13c1e66a0f3",
+    "MainActivity.java": "d88208853f26cb281d1f97bc1aed86ea7ac9c75e9af70e84c107827c9130133e",
+    "QrLog.java": "30bb43ac16d5d0a6d9b6e2405ad66d928fc350b87448ed0d48d83fe9c650ae44",
+    "QrLoginDialog.java": "78f1cb4c75b652c592ec769dadf7b81bedb6db913fd09dbf0fe7224968d8f219",
+    "QrLoginGate.java": "91779954ffc9a9d92bd9fb9b2302f8a668bfeb8faf0b56f5c9013236721d23c9",
+    "QrLoginProtocol.java": "566cc5e1379fc7ac716d20ffd54cf31c2e0ae23b4aa8b9f45ed335fc119f29e4",
+    "QrLoginSdk.java": "6338651b212d24a0fd84b187e91de88510223b4767e75549b151e0e9940404f1",
+    "WheelPointer.java": "2af72d632365f6556008ee46a00e85828048ca3913d762545723356d9b3d8030"
+  },
+  "baseline_user_confirmed_success": true,
+  "standalone_device_login_verified": false,
+  "combined_standalone_device_input_verified": false,
+  "local_only": true,
+  "delivered_apk": "wanmian.hook.mihayou-1.2.0.apk",
+  "uploaded": false,
+  "installed_on_device": false,
+  "release_date": "2026-11-15",
+  "features": [
+    "qr_login",
+    "desktop_style_qr_page",
+    "module_input_settings",
+    "persistent_input_checkbox",
+    "automatic_input_activation",
+    "desktop_layout",
+    "relative_pointer_capture",
+    "mouse_sensitivity",
+    "escape_return_tab_bridge",
+    "tab_wheel_position"
+  ],
+  "input_switch_default": "off on first install; persistent module checkbox; F8 overrides the current game session only",
+  "in_game_input_overlay": false,
+  "test_results": {
+    "test_keyboard_mouse.py": 564,
+    "test_keyboard_pointer.py": 45,
+    "test_mouse_relative.py": 29,
+    "test_input_keys.py": 64
+  },
+  "unchanged_qr_sources_from_1_1_1": [
+    "GameQrLogin.java",
+    "QrLoginDialog.java",
+    "QrLoginProtocol.java",
+    "QrLoginGate.java",
+    "QrLoginSdk.java",
+    "QrLog.java"
+  ],
+  "qr_report_reused_with_matching_source_hashes": true,
+  "input_device_behavior_verified": false,
+  "device_readonly_inspection": {
+    "installed_module_version": "1.1.1",
+    "game_running": false,
+    "external_keyboard_mouse_detected": false
+  },
+  "implementation_notes": "docs/input-1.2.0.md"
+}
